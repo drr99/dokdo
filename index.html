@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,13 +7,43 @@
     <link rel="stylesheet" href="css/font.css" />
     <link rel="stylesheet" href="css/reset.css" />
     <link rel="stylesheet" href="css/dokdo.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
   </head>
   <body>
+    <div class="swiper bg_img">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="slogan1">
+            <div class="header_img"><img src="img/visual_tx.svg" alt="" width="430"></div>
+            <div class="header_txt">
+            독도에 대한 의미를 되새기는 특별한 공간,<br />
+            독도의 삶과 역사를 잊지 않기 위해 독도체험관이 앞장서겠습니다.
+            </div>
+            <div class="header_btn"><a href="samdasoo.html">전시안내 보기</a></div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="slogan2">
+            <div class="header_img"><img src="img/visual_tx.svg" alt="" width="430"></div>
+            <div class="header_txt">
+            세종특별자치시교육청 독도체험관은 독도에 대한<br />
+            올바른 이해와 영토 주권의식을 확산시키고자 마련된 공간입니다.
+            </div>
+            <div class="header_btn"><a href="#">전시안내 보기</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-button-next" aria-label="이미지 다음 이동"></div>
+      <div class="swiper-button-prev" aria-label="이미지 이전 이동"></div>
+    </div>
+    
+    <!------------------ //swiper ----------------->
+
     <nav id="nav">
       <div class="container">
         <div class="logo">
-          <img src="img/logo_simbol.svg" alt="" width="41" />
-          <img src="img/logo_tx.svg" alt="" width="245"  />
+          <img src="img/logo_simbol.svg" alt="세종특별자치시교육청" width="41" />
+          <img class="sejong" src="img/logo_tx.svg" alt="독도전시관" width="245"  />
         </div>
         <div class="gnb">
           <ul class="mainmenu">
@@ -52,38 +82,234 @@
               </ul>
             </li>
           </ul>
-    <!------------------ //mainmenu ----------------->
-
         </div>
         <div class="member">
           <a href="#">로그인</a>
           <a>•</a>
-          <a href="#">회원가입</p>
+          <a href="#">회원가입</a>
         </div>
       </div>
     </nav>
     <!------------------ //nav ----------------->
-    <header id="header">
-      <div class="container">
-        <div class="header_img"><img src="img/visual_tx.svg" alt="" width="430"></div>
-        <div class="header_txt">
-          독도에 대한 의미를 되새기는 특별한 공간,<br />
-          독도의 삶과 역사를 잊지 않기 위해 독도체험관이 앞장서겠습니다.
-        </div>
-        <div class="header_btn">전시안내 보기</div>
-      </div>
-    </header>
-    <!------------------ //header ----------------->
 
     <main id="main">
-      <div class="container"></div>
+      <div class="container">
+        <div class="green_cicle">
+          <a href="#" class="btn_cicle">
+            <img src="img/icon_apply.svg" alt="" width="30">단체예약<br>신청
+          </a>
+        </div>
+
+        <section class="section01">
+          <div class="dokdo_baro">
+            <div class="dokdo_padding">
+              <div class="dokdo_title">독도 바로알기</div>
+              <div class="dokdo_glay"> 독도의 역사를 배우고, 자연을 체험하며 독도영토주권 <br>
+              수호 의지를 다질 수 있는 소중한 시간이 되기를 바랍니다. </div>
+              <a href="#" class="btn_color">바로가기 ↗</a>
+            </div>
+          </div>
+          <div class="dokdo_guide">
+            <div class="dokdo_padding">
+              <div class="dokdo_title">관람안내</div>
+              <div class="phon">
+                <div class="phom_icon"></div>
+                <p>044-999-6393</p>
+                <a href="#">관람 문의하기</a>
+              </div>
+              <div class="select">
+                
+                ▪ <div class="dokdo_sFont">관람시간</div>
+                <div class="dokdo_glay">
+                화요일-토요일 9:00 ~ 17:00 
+                <br>(점심시간 12:00~13:00, 입장마감 16:340)
+                </div>
+              </div>
+              <div class="select">
+                ▪ <div class="dokdo_sFont">휴관안내</div>
+                <div class="dokdo_glay">일요일, 월요일 및 공휴일</div>
+              </div>
+              <div class="select">
+                ▪ <div class="dokdo_sFont location">위치</div>
+                <div class="dokdo_glay">세종특별자치시 새롬서로 68 새롬고등학교 1층</div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section02">
+          <div class="intro01">
+            <img src="img/img_about01.jpg" alt="" class="int_img1">
+            <div class="text_box">
+              <div class="dokdo_title">
+                안녕하십니까? <br>
+                독도와 <span>독도체험관</span>을 사랑해 주셔서 진심으로<br>
+                감사드립니다.</div>
+              <div class="dokdo_glay"> 
+                세종특별자치시교육청 독도체험관은 ‘찾아가는 독도교육의 장’으로서, 세종시 지역의 학생, 교원, 학부모, 
+                시민들에게 독도에 대한 이해를 높이고, 독도에 대한 사랑과 영토 주권의식을 확산시키고자 개관하였습니다.
+              </div>
+            </div>
+          </div>
+          <div class="intro02">
+            <div class="text_box">
+              <div class="dokdo_title">
+                우리민족의 <span>정신이자 자존심인 독도</span>에 대한 <br>
+                명확한 역사관과 영토관을 갖게되기를 <br>
+                희망합니다.
+              </div>
+              <div class="dokdo_glay">
+                <p>독도는 우리민족의 정신이자 자존심이므로 우리 학생, 교원, 학부모, 시민들 모두에게 독도에 
+                  대한 명확한 역사관과 영토관을 갖게하고, 우리의 소중한 땅 독도를 지키고 가꾸려는 의지를 키우는 것이 
+                  이 시대를 사는 우리의 중요한 임무이자 역사적 사명이라 생각합니다.</p><br>
+                <p>독도체험관의 다양한 정보가 이곳을 찾는 모든 분들께서 유의미하게 학습‧체험하시는데 
+                  작은 도움이 되기를 바라고, 우리 모두가 독도를 사랑하고 실천하는 계기가 되기를 희망하며, 
+                  독도체험관이 지역사회의 교육 및 문화공간이 되기를 기대합니다. </p>
+                  <br><span>감사합니다.</span>
+                </div>
+            </div>
+            <img src="img/img_about02.jpg" alt="" class="int_img2">
+          </div>
+        </section>
+        <section class="section03">
+            <div class="notice">
+              <p>공지사항</p>
+              <div class="dokdo_glay">
+                독도의 미래를 생각하는 공간으로<br> 
+                앞으로도 지속적으로 활용되기를 바랍니다.
+              </div>
+              <div class="news_control">
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+              </div>
+            </div>
+          <div class="swiper news">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide news_but">
+                <div class="news_img img1"></div>
+                <p>NEWS</p>
+                <a href="#">독도체험관 겨울방학 독도체험 안내</a>
+                <div class="dokdo_glay">겨울방학 독도체험 신나는 독도탐험대! 
+                    일시 : 2026. 2. 3.(화) ~ 2. 14.(토) 9:00~17:00 (점심시간 12:00~13:00 제외)
+                </div>
+              </div>
+              <div class="swiper-slide news_but">
+                <div class="news_img img2"></div>
+                <p>NEWS</p>
+                <a href="#">2025년 독도의 날 기념 독도체험관 방문 이벤트</a>
+                <div class="dokdo_glay">2025년 독도의 날 기념 독도체험관 방문 이벤트 
+                  - 독도 강치 가방걸이 인형 증정(선착순 150명) 일시 : 2025. 10. 25.(토) 9:00~17:00
+                </div>
+              </div>
+              <div class="swiper-slide news_but">
+                <div class="news_img img3"></div>
+                <p>NEWS</p>
+                <a href="#">2025년 새롬고와 독도체험관이 함께하는 독도특별전 안내</a>
+                <div class="dokdo_glay">우리 땅, 독도를 담다 2025년 새롬고와 독도체험관이 함께하는 독도특별전
+                  일시 : 2025. 10. 20.(월) ~ 10. 31.(금)
+                </div>
+              </div>
+              <div class="swiper-slide news_but">
+                <div class="news_img img4"></div>
+                <p>NEWS</p>
+                <a href="#">2025학년도 하반기 독도체험교실 안내</a>
+                <div class="dokdo_glay">2025학년도 하반기 독도체험교실 (행사안내) 기간 : 2025. 8. 26.(화) ~ 12. 19.(금)
+                  대상 : 유, 초, 중, 고등학교 학급 및 동아리
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+        </section>
+        
+        <section class="section04">
+          <div class="banner">
+            <div class="bn_txt">
+              <a href="#">
+                <h3>체험존 안내</h3>
+                <p>독도체험관은 대한민국 동쪽 끝, <br>
+                  우리의 섬 독도를 만나는 체험 공간입니다.</p>
+                <img src="img/icon_experience.svg" alt="" width="100">
+              </a>
+              <a href="#">
+                  <h3>영상관 안내</h3>
+                <p>가상현실(VR)과 같은 최신 기법을 활용하여 <br>
+                  실감형 콘텐츠 등을 적용한 독도 영상관입니다.</p>
+                <img src="img/icon_theater.svg" alt="" width="100">
+              </a>
+            </div>
+          </div>
+
+        </section>
+      </div>
     </main>
     <!------------------ //main ----------------->
 
     <footer id="footer">
-      <div class="container"></div>
+          <ul class="infoCopy">
+							<li><a href="#">이용약관</a></li>
+							<li><a href="#">개인정보취급방침</a></li>
+							<li><a href="#">이메일주소무단수집거부</a></li>
+						</ul>
+            <ul class="ftInfo">
+							<li>주소.  (30126) 세종특별자치시 새롬서로 68 새롬고등학교 1층 독도체험관</li>
+							<li>문의전화.  044-999-6393</li>
+						</ul>
+						<p class="copyright">© 2022 Dokdo Exhibitonon All rights reserved .</p>
     </footer>
     <!------------------ //footer ----------------->
 
+ <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var mainswiper = new Swiper(".bg_img", {
+      loop: true,
+      slidesPerView: 1,
+      spaceBetween: 0,
+      speed: 1000,
+      keyboard: {
+        enabled: true,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+    window.addEventListener("scroll", function () {
+  const nav = document.querySelector("#nav");
+
+  if (window.scrollY > 50) {
+    nav.classList.add("scrolled");
+  } else {
+    nav.classList.remove("scrolled");
+  }
+});
+
+
+var newsSwiper = new Swiper(".news", {
+
+  slidesPerView: 2.5,
+  spaceBetween: 40,
+  loop: true,
+  grabCursor: true,
+  loopedSlides: 4,
+  speed: 1000,
+  autoplay: {
+        delay: 5000,
+        disableOnInteraction: false,
+      },
+  navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev"
+  }
+
+});
+
+  </script>
   </body>
 </html>
